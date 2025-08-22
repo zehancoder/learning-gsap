@@ -64,7 +64,7 @@ export const PlayWithText = () => {
         ))}
         {textInArr2.map((word, i) => (
           <span key={i} className="inline-block text-white span2">
-            <p>hello world</p>
+            
             {word}
           </span>
         ))}
